@@ -23,15 +23,13 @@ I work as a web developer, creating efficient, scalable, and user-friendly web s
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-Total Time: 56 mins
+Total Time: 33 mins
 
-TypeScript   46 mins               ████████████████████▓░░░░   82.46 %
-Markdown     9 mins                ████░░░░░░░░░░░░░░░░░░░░░   15.86 %
-JSON         0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.97 %
-CSS          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 %
-TOML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
+TypeScript   24 mins               ██████████████████░░░░░░░   72.29 %
+Markdown     9 mins                ██████▓░░░░░░░░░░░░░░░░░░   26.63 %
+CSS          0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.08 %
 ```
 
 <!--END_SECTION:waka-->
